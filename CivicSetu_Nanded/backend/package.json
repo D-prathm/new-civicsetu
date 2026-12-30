@@ -1,0 +1,27 @@
+{
+  "name": "civicsetu-backend",
+  "version": "2.0.0",
+  "description": "CivicSetu Node.js + Express + Supabase PostgreSQL backend with real user registration, session tracking, and sequence-based complaint IDs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node initDb.js",
+    "migrate": "node initDb.js",
+    "test": "node test/integration.test.js && node test/upgrade.test.js",
+    "test:secure": "node test/secure.test.js",
+    "test:policy": "node test/policy.test.js",
+    "test:sla": "node test/sla.test.js",
+    "test:ext2": "node test/prompt-injection.test.js",
+    "test:ext3": "node test/workflow.test.js",
+    "test:all3": "node test/all-three-extensions.test.js",
+    "test:stage12": "node test/stage1-stage2.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
